@@ -1,0 +1,28 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Kürbis-Linsen-Suppe",
+  "description": "Cremige Herbstsuppe aus geröstetem Hokkaido-Kürbis und Roten Linsen mit Kokosmilch und Curry-Gewürzen. Perfekt für kalte Novembertage.",
+  "prepTime": "PT10M",
+  "recipeIngredient": [
+    "200g Hokkaido-Kürbis (geröstet)",
+    "60g Rote Linsen (ca. 150g gekocht)",
+    "60g Karotten",
+    "40ml Kokosmilch",
+    "200ml Wasser oder Gemüsebrühe",
+    "5g Ingwer (frisch)",
+    "1 Zehe Knoblauch",
+    "2g Currypulver",
+    "10g Kürbiskerne",
+    "Salz",
+    "Pfeffer"
+  ],
+  "recipeInstructions": "Karotten in kleine Würfel schneiden.\nIngwer fein reiben, Knoblauch fein hacken.\n\nGerösteten Kürbis, vorgekochte Rote Linsen und Karottenwürfel in einen Topf geben.\n200ml Wasser oder Gemüsebrühe hinzufügen.\nKokosmilch hinzufügen.\nIngwer, Knoblauch und Currypulver einrühren.\n\nAufkochen und 5 Minuten bei mittlerer Hitze köcheln lassen.\nMit einem Pürierstab zu einer cremigen Suppe pürieren.\nMit Salz, Pfeffer und ggf. mehr Curry abschmecken.\n\nKürbiskerne in einer Pfanne ohne Öl kurz rösten, bis sie duften.\nSuppe in eine Schüssel geben und mit gerösteten Kürbiskernen garnieren.",
+  "keywords": "whole food,KI Rezepte,food prep,vegetarisch,vegan,Mittagessen,suppe,kürbis,linsen",
+  "nutrition": {
+    "calories": "412",
+    "carbohydrateContent": "55.2g",
+    "proteinContent": "20.6g",
+    "fatContent": "14.0g"
+  }
+}
