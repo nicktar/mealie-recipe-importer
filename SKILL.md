@@ -41,7 +41,6 @@ python3 scripts/convert_mealie.py input.json --category "FRÜHSTÜCK" --append
 - **FRÜHSTÜCK:** overnight, oats, porridge, chia, pudding
 - **MITTAGESSEN & ABENDESSEN:** Default für Hauptgerichte
 - **DRESSINGS & SAUCEN:** dressing, sauce, vinaigrette, tahini
-- **SNACKS & EXTRAS:** snack, riegel, geröstet
 
 **Manuelle Override möglich via `--category` Flag**
 
@@ -74,7 +73,7 @@ python3 scripts/convert_mealie.py recipe.json
 python3 scripts/convert_mealie.py recipe.json --append --output /path/to/recipe-database.md
 
 # Kategorie überschreiben
-python3 scripts/convert_mealie.py dessert.json --category "SNACKS & EXTRAS" --append
+python3 scripts/convert_mealie.py dessert.json --category "FRÜHSTÜCK" --append
 ```
 
 ## Post-Conversion Review
@@ -97,7 +96,7 @@ python3 scripts/convert_mealie.py dessert.json --category "SNACKS & EXTRAS" --ap
 
 4. **Format-Konsistenz:**
    - Zutaten haben Mengenangaben
-   - Instruktionen nummeriert und klar
+   - Instruktionen klar
    - Kategorie korrekt
 
 ## Format-Details

@@ -43,7 +43,7 @@ def parse_prep_time(prep_time: str) -> str:
 def categorize_recipe(recipe: Dict) -> str:
     """
     Determine recipe category based on keywords and name.
-    Returns: 'FRÜHSTÜCK', 'MITTAGESSEN & ABENDESSEN', 'DRESSINGS & SAUCEN', or 'SNACKS & EXTRAS'
+    Returns: 'FRÜHSTÜCK', 'MITTAGESSEN & ABENDESSEN', or 'DRESSINGS & SAUCEN'
     """
     name = recipe.get("name", "").lower()
     keywords = recipe.get("keywords", "").lower()
@@ -57,11 +57,6 @@ def categorize_recipe(recipe: Dict) -> str:
     sauce_terms = ["dressing", "sauce", "vinaigrette", "tahini", "pesto", "hummus"]
     if any(term in name for term in sauce_terms):
         return "DRESSINGS & SAUCEN"
-    
-    # Check for snacks
-    snack_terms = ["snack", "riegel", "balls", "bites", "geröstet"]
-    if any(term in name for term in snack_terms) or "snack" in keywords:
-        return "SNACKS & EXTRAS"
     
     # Default: main meal
     return "MITTAGESSEN & ABENDESSEN"
@@ -152,7 +147,7 @@ def main():
     parser.add_argument("input", help="Input Mealie JSON file")
     parser.add_argument("--output", default="recipe-database.md", help="Output file (default: recipe-database.md)")
     parser.add_argument("--append", action="store_true", help="Append to existing file instead of overwrite")
-    parser.add_argument("--category", choices=["FRÜHSTÜCK", "MITTAGESSEN & ABENDESSEN", "DRESSINGS & SAUCEN", "SNACKS & EXTRAS"],
+    parser.add_argument("--category", choices=["FRÜHSTÜCK", "MITTAGESSEN & ABENDESSEN", "DRESSINGS & SAUCEN"],
                        help="Force specific category (otherwise auto-detect)")
     
     args = parser.parse_args()

@@ -75,10 +75,6 @@
 **DRESSINGS & SAUCEN**
 - Trigger words: dressing, sauce, vinaigrette, tahini, pesto, hummus
 
-**SNACKS & EXTRAS**
-- Trigger words: snack, riegel, balls, bites, geröstet
-- Keyword: snack
-
 ## Formatting Guidelines
 
 ### Ingredient Format
